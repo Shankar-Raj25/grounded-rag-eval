@@ -1,0 +1,70 @@
+{
+  "total_cases": 8,
+  "retrieval_hit_rate_at_3": 1.0,
+  "keyword_groundedness_rate": 0.8333,
+  "citation_presence_rate": 1.0,
+  "refusal_accuracy": 1.0,
+  "avg_latency_ms": 1.78,
+  "details": [
+    {
+      "query": "What is the Convoy Effect in FCFS?",
+      "type": "answerable",
+      "retrieval_hit": true,
+      "keyword_match": true,
+      "has_citation": true,
+      "latency_ms": 1.49
+    },
+    {
+      "query": "Which algorithm is optimal for minimizing average waiting time?",
+      "type": "answerable",
+      "retrieval_hit": true,
+      "keyword_match": false,
+      "has_citation": true,
+      "latency_ms": 1.21
+    },
+    {
+      "query": "What are the four Coffman conditions for deadlock?",
+      "type": "answerable",
+      "retrieval_hit": true,
+      "keyword_match": true,
+      "has_citation": true,
+      "latency_ms": 1.12
+    },
+    {
+      "query": "What does 2NF eliminate in database normalization?",
+      "type": "answerable",
+      "retrieval_hit": true,
+      "keyword_match": true,
+      "has_citation": true,
+      "latency_ms": 1.86
+    },
+    {
+      "query": "What is the difference between 3NF and BCNF?",
+      "type": "answerable",
+      "retrieval_hit": true,
+      "keyword_match": true,
+      "has_citation": true,
+      "latency_ms": 1.56
+    },
+    {
+      "query": "What does Atomicity mean in ACID properties?",
+      "type": "answerable",
+      "retrieval_hit": true,
+      "keyword_match": true,
+      "has_citation": true,
+      "latency_ms": 5.02
+    },
+    {
+      "query": "Who won the 2026 FIFA World Cup?",
+      "type": "unanswerable",
+      "refused_correctly": true,
+      "latency_ms": 0.86
+    },
+    {
+      "query": "What is the current stock price of Tata Motors?",
+      "type": "unanswerable",
+      "refused_correctly": true,
+      "latency_ms": 1.09
+    }
+  ]
+}

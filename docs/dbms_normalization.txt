@@ -1,0 +1,6 @@
+Database Normalization and ACID Properties:
+First Normal Form (1NF) requires that every attribute contains only atomic (indivisible) values with no repeating groups.
+Second Normal Form (2NF) must be in 1NF and have no partial dependency, meaning no non-prime attribute depends on a proper subset of any candidate key.
+Third Normal Form (3NF) eliminates transitive dependencies: for every functional dependency X -> Y, either X is a superkey or Y is a prime attribute.
+Boyce-Codd Normal Form (BCNF) is stricter than 3NF: for every non-trivial functional dependency X -> Y, X must be a superkey.
+ACID properties ensure reliable transactions: Atomicity (all-or-nothing), Consistency (preserves DB invariants), Isolation (concurrent execution matches serializability), and Durability (committed changes survive crashes).

@@ -1,0 +1,5 @@
+CPU Scheduling Algorithms in Operating Systems:
+First-Come, First-Served (FCFS) is non-preemptive and executes processes in the order they arrive. It suffers from the Convoy Effect when a long CPU-bound process holds the CPU ahead of short I/O-bound processes.
+Shortest Job First (SJF) selects the process with the smallest burst time. SJF is provably optimal for minimizing average waiting time, but it can cause starvation for long processes.
+Round Robin (RR) is a preemptive algorithm designed for time-sharing systems. Each process gets a fixed time quantum q. If q is too large, RR behaves like FCFS; if q is too small, context switch overhead increases.
+Deadlock occurs when four Coffman conditions hold simultaneously: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.

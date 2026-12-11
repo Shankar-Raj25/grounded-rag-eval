@@ -1,0 +1,5 @@
+pypdf
+scikit-learn
+pandas
+streamlit
+pytest
